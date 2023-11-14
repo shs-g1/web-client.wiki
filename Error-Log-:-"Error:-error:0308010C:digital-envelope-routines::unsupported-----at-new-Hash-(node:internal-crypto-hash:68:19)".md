@@ -43,9 +43,12 @@ Node.js v20.9.0
 
 # 해결책
 
+터미널에 아래와 같이 입력\
+`
 $ npm install react-scripts@latest
+`
 
-react-script 버전문제
+react-script 버전 문제로 확인됨
 
 ### 참고
 https://github.com/matiasdelellis/facerecognition/issues/613
