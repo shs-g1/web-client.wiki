@@ -1,6 +1,0 @@
-* [Home](Home)
-* [Page 1](Page-1)
-* [Page 2](Page-2)
-  * [Subpage 2.1](Page-2.1)
-  * [Subpage 2.2](Page-2.2)
-* [Page 3](Page-3)
