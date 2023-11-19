@@ -130,4 +130,4 @@
 ~~~
 
 ***
-## 작성자 : @LIG-JY
+## 작성자 : [이재연](https://github.com/LIG-JY)
